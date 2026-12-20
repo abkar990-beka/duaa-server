@@ -1,0 +1,1 @@
+{"description":"خادم دعوة بظهر الغيب — Node.js بدون تبعيات","engines":{"node":">=18"},"main":"server.js","name":"duaa-bithahr-alghaib-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
